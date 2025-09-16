@@ -1,0 +1,82 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin-top: 56px;
+}
+p{
+    color:blue;
+}
+h2 {
+    margin-bottom: 30px;
+    color:red;
+}
+.invalid{
+    color:black;
+}
+.sample {
+color:red;
+text-align: center;
+}
+.section-padding {
+    padding: 60px 0;
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.75);
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: white;
+}
+.card {
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.carousel-item {
+    text-align: center;
+}
+.testimonial {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin: 0 auto;
+    max-width: 600px;
+}
+.gallery img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 20px 0;
+}
+footer a {
+    color: white;
+    margin-right: 10px;
+}
+footer a:hover {
+    color: #ffc107;
+}
+@media (max-width: 768px) {
+    .timeline > li {
+        padding-left: 0;
+        padding-right: 50%;
+    }
+
+.timeline > li > .timeline-panel {
+        width: 100%;
+        float: none;
+    }
+
+.timeline > li > .timeline-panel::before {
+        left: -14px;
+        right: auto;
+        border-left: 0 solid #d4d4d4;
+        border-right: 14px solid #d4d4d4;
+    }
+}
